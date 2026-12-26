@@ -1,0 +1,20 @@
+Test ETH funding: client: sent 0x7de932fc0534295a9d4ba4afdb1cf590915094ed385fbaf015754c7ae9567dd3
+Test ETH funding: provider: sent 0xdcffbbbe7721b7c3d117f52e7e041109bf174c26a7ff1d3d1114457bfb899baa
+Test ETH funding: provider: confirmed, block 12416942
+Test ETH funding: client: confirmed, block 12416941
+Client registration: sent 0x0dc112024db321b31099b84a9cf5e2b9b69f05f310b2e50a2bd0bffb95848280
+Provider registration: sent 0x6ae5a48ce1c3a2f6e36d37f7ef37698bc0029a0ee388be99582ebab1afe7ebdb
+Client registration: confirmed, block 12416944
+Provider registration: confirmed, block 12416944
+Token allowance 100 FTT: sent 0xbe89524124ee89a6b59b61f99c3895afdde96526e6d65663371b16d11bd0ddbd
+Token allowance 100 FTT: confirmed, block 12416946
+Create and fund deal 100 FTT: sent 0xabe9ca1aacbe60ddc2d946761ec34828cff499fe0d4124301352add98d3e829a
+Create and fund deal 100 FTT: confirmed, block 12416948
+Deliver freight service: sent 0x57af8665cae3f0ecb4e0b75c13335dae9a20c957103aa0f10b22b4f3368c428b
+Deliver freight service: confirmed, block 12416949
+Accept service and credit provider: sent 0x66695359ee8bc7fd4d93525c7472f3db5c696278610ec86e70567e047541944c
+Accept service and credit provider: confirmed, block 12416950
+Withdraw 100 FTT: sent 0xca694527edf7e21423f80ee46702079b67d214a8fe796d260ef5c27b19fcc55f
+Withdraw 100 FTT: confirmed, block 12416952
+{"customerBalance":"900.0","providerBalance":"100.0","locked":"0.0","credits":"0.0","escrowBalance":"0.0","dealState":4}
+Sepolia two-account scenario PASS

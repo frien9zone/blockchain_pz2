@@ -1,0 +1,110 @@
+{
+  "chainId": 11155111,
+  "accounts": {
+    "admin": "0x6635370D75C6Ee37afd4B90D05b570b7F99F5Cdd",
+    "client": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+    "provider": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+    "arbiter": "0x1DCe4C7F6D1717089935EE0b98c1190D5a70d39C"
+  },
+  "escrow": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+  "transactions": [
+    {
+      "label": "Test ETH funding: client",
+      "from": "0x6635370D75C6Ee37afd4B90D05b570b7F99F5Cdd",
+      "to": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+      "hash": "0x7de932fc0534295a9d4ba4afdb1cf590915094ed385fbaf015754c7ae9567dd3",
+      "explorer": "https://sepolia.etherscan.io/tx/0x7de932fc0534295a9d4ba4afdb1cf590915094ed385fbaf015754c7ae9567dd3",
+      "status": 1,
+      "blockNumber": 12416941,
+      "gasUsed": 204600
+    },
+    {
+      "label": "Test ETH funding: provider",
+      "from": "0x6635370D75C6Ee37afd4B90D05b570b7F99F5Cdd",
+      "to": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+      "hash": "0xdcffbbbe7721b7c3d117f52e7e041109bf174c26a7ff1d3d1114457bfb899baa",
+      "explorer": "https://sepolia.etherscan.io/tx/0xdcffbbbe7721b7c3d117f52e7e041109bf174c26a7ff1d3d1114457bfb899baa",
+      "status": 1,
+      "blockNumber": 12416942,
+      "gasUsed": 204600
+    },
+    {
+      "label": "Client registration",
+      "from": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+      "to": "0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+      "hash": "0x0dc112024db321b31099b84a9cf5e2b9b69f05f310b2e50a2bd0bffb95848280",
+      "explorer": "https://sepolia.etherscan.io/tx/0x0dc112024db321b31099b84a9cf5e2b9b69f05f310b2e50a2bd0bffb95848280",
+      "status": 1,
+      "blockNumber": 12416944,
+      "gasUsed": 362704
+    },
+    {
+      "label": "Provider registration",
+      "from": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+      "to": "0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+      "hash": "0x6ae5a48ce1c3a2f6e36d37f7ef37698bc0029a0ee388be99582ebab1afe7ebdb",
+      "explorer": "https://sepolia.etherscan.io/tx/0x6ae5a48ce1c3a2f6e36d37f7ef37698bc0029a0ee388be99582ebab1afe7ebdb",
+      "status": 1,
+      "blockNumber": 12416944,
+      "gasUsed": 460634
+    },
+    {
+      "label": "Token allowance 100 FTT",
+      "from": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+      "to": "0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+      "hash": "0xbe89524124ee89a6b59b61f99c3895afdde96526e6d65663371b16d11bd0ddbd",
+      "explorer": "https://sepolia.etherscan.io/tx/0xbe89524124ee89a6b59b61f99c3895afdde96526e6d65663371b16d11bd0ddbd",
+      "status": 1,
+      "blockNumber": 12416946,
+      "gasUsed": 128333
+    },
+    {
+      "label": "Create and fund deal 100 FTT",
+      "from": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+      "to": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "hash": "0xabe9ca1aacbe60ddc2d946761ec34828cff499fe0d4124301352add98d3e829a",
+      "explorer": "https://sepolia.etherscan.io/tx/0xabe9ca1aacbe60ddc2d946761ec34828cff499fe0d4124301352add98d3e829a",
+      "status": 1,
+      "blockNumber": 12416948,
+      "gasUsed": 718755
+    },
+    {
+      "label": "Deliver freight service",
+      "from": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+      "to": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "hash": "0x57af8665cae3f0ecb4e0b75c13335dae9a20c957103aa0f10b22b4f3368c428b",
+      "explorer": "https://sepolia.etherscan.io/tx/0x57af8665cae3f0ecb4e0b75c13335dae9a20c957103aa0f10b22b4f3368c428b",
+      "status": 1,
+      "blockNumber": 12416949,
+      "gasUsed": 44899
+    },
+    {
+      "label": "Accept service and credit provider",
+      "from": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+      "to": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "hash": "0x66695359ee8bc7fd4d93525c7472f3db5c696278610ec86e70567e047541944c",
+      "explorer": "https://sepolia.etherscan.io/tx/0x66695359ee8bc7fd4d93525c7472f3db5c696278610ec86e70567e047541944c",
+      "status": 1,
+      "blockNumber": 12416950,
+      "gasUsed": 282243
+    },
+    {
+      "label": "Withdraw 100 FTT",
+      "from": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+      "to": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "hash": "0xca694527edf7e21423f80ee46702079b67d214a8fe796d260ef5c27b19fcc55f",
+      "explorer": "https://sepolia.etherscan.io/tx/0xca694527edf7e21423f80ee46702079b67d214a8fe796d260ef5c27b19fcc55f",
+      "status": 1,
+      "blockNumber": 12416952,
+      "gasUsed": 145873
+    }
+  ],
+  "final": {
+    "customerBalance": "900.0",
+    "providerBalance": "100.0",
+    "locked": "0.0",
+    "credits": "0.0",
+    "escrowBalance": "0.0",
+    "dealState": 4
+  }
+}

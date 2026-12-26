@@ -1,0 +1,32 @@
+{
+  "chainId": 11155111,
+  "accounts": {
+    "admin": "0x6635370D75C6Ee37afd4B90D05b570b7F99F5Cdd",
+    "client": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+    "provider": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+    "arbiter": "0x1DCe4C7F6D1717089935EE0b98c1190D5a70d39C"
+  },
+  "escrow": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+  "transactions": [
+    {
+      "label": "Test ETH funding: client",
+      "from": "0x6635370D75C6Ee37afd4B90D05b570b7F99F5Cdd",
+      "to": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+      "hash": "0x20f805910fafbafb9796ef3a5e2b41eeb51898fb31525f17c74b5a0547a4b0b7",
+      "explorer": "https://sepolia.etherscan.io/tx/0x20f805910fafbafb9796ef3a5e2b41eeb51898fb31525f17c74b5a0547a4b0b7",
+      "status": 0,
+      "blockNumber": 12416933,
+      "gasUsed": 21000
+    },
+    {
+      "label": "Test ETH funding: provider",
+      "from": "0x6635370D75C6Ee37afd4B90D05b570b7F99F5Cdd",
+      "to": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+      "hash": "0x655a86f85f399ad9358320f23bf9b1d432f7ea754df6f9e5045794aea667744a",
+      "explorer": "https://sepolia.etherscan.io/tx/0x655a86f85f399ad9358320f23bf9b1d432f7ea754df6f9e5045794aea667744a",
+      "status": 0,
+      "blockNumber": 12416933,
+      "gasUsed": 21000
+    }
+  ]
+}

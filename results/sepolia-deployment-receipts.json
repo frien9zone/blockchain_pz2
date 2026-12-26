@@ -1,0 +1,26 @@
+{
+  "chainId": 11155111,
+  "contracts": {
+    "token": {
+      "address": "0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+      "transactionHash": "0x9da56e53c4d89e9b8b0907ddba230bd0332c3f8a98a559bc664376709bc25f43",
+      "blockNumber": 12416915,
+      "gasUsed": 5217098,
+      "status": 1
+    },
+    "registry": {
+      "address": "0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+      "transactionHash": "0x97e01e2295ba396c9f124f8ba4d4b7e7530d3d9136ec65ec4d49ab2155117451",
+      "blockNumber": 12416917,
+      "gasUsed": 5619254,
+      "status": 1
+    },
+    "escrow": {
+      "address": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "transactionHash": "0x2eecb9bf87c671b01cda055f812ebfc5d9af92e7d7e8b9c320b0e959648dd115",
+      "blockNumber": 12416920,
+      "gasUsed": 14603851,
+      "status": 1
+    }
+  }
+}

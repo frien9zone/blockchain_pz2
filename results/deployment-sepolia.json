@@ -1,0 +1,56 @@
+{
+  "chainId": 11155111,
+  "token": "0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+  "registry": "0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+  "escrow": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+  "deploymentBlock": 12416920,
+  "transactions": {
+    "token": "0x9da56e53c4d89e9b8b0907ddba230bd0332c3f8a98a559bc664376709bc25f43",
+    "registry": "0x97e01e2295ba396c9f124f8ba4d4b7e7530d3d9136ec65ec4d49ab2155117451",
+    "escrow": "0x2eecb9bf87c671b01cda055f812ebfc5d9af92e7d7e8b9c320b0e959648dd115"
+  },
+  "accounts": {
+    "admin": "0x6635370D75C6Ee37afd4B90D05b570b7F99F5Cdd",
+    "client": "0xbFa26a69Eb5e81A3981b9E4633e76E3ceBD3300b",
+    "provider": "0x1FC92D4B139DC6c150E5cfa54656D43e7Dbd809D",
+    "arbiter": "0x1DCe4C7F6D1717089935EE0b98c1190D5a70d39C"
+  },
+  "verified": true,
+  "verification": {
+    "PaymentToken": {
+      "address": "0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-12-26T14:23:18Z",
+      "matchId": "63796981",
+      "verifiedSource": "https://repo.sourcify.dev/11155111/0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+      "blockExplorer": "https://sepolia.etherscan.io/address/0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7"
+    },
+    "UserRegistry": {
+      "address": "0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-12-26T14:23:38Z",
+      "matchId": "63797001",
+      "verifiedSource": "https://repo.sourcify.dev/11155111/0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+      "blockExplorer": "https://sepolia.etherscan.io/address/0xDC0b2f7047004Cf0C309e28901a5008a8be740a9"
+    },
+    "Escrow": {
+      "address": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-12-26T14:23:58Z",
+      "matchId": "63797033",
+      "verifiedSource": "https://repo.sourcify.dev/11155111/0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "blockExplorer": "https://sepolia.etherscan.io/address/0xbF0B7C870417da84C54D154F7811C203EcC3CeB5"
+    }
+  },
+  "explorer": {
+    "PaymentToken": "https://sepolia.etherscan.io/address/0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+    "UserRegistry": "https://sepolia.etherscan.io/address/0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+    "Escrow": "https://sepolia.etherscan.io/address/0xbF0B7C870417da84C54D154F7811C203EcC3CeB5"
+  }
+}

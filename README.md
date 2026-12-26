@@ -45,13 +45,28 @@ npm run indexer
 
 Додаткове завдання: виконавець може підписати EIP-712 повідомлення доставки, інший акаунт надсилає підпис і оплачує газ. Скрипт demo та тест перевіряють повний сценарій з окремим relayer. Номер nonce, строк дії та домен захищають від повторів/іншої мережі. Індексер: http://127.0.0.1:8787/events?chainId=31337&limit=50.
 
-## Sepolia (ще не розгорнуто)
-Створити окремі тестові акаунти, отримати тестові ETH для deployer та користувачів. Не використовувати реальні кошти або seed-фразу. Скопіювати .env.example до .env **локально**, вказати SEPOLIA_RPC_URL, DEPLOYER_PRIVATE_KEY (лише окремий тестовий гаманець), ETHERSCAN_API_KEY, публічні CLIENT_ADDRESS, PROVIDER_ADDRESS, ARBITER_ADDRESS. .env і приватні ключі не комітити.
+## Sepolia — розгорнуто та верифіковано
+Контракти розгорнуто 26.12.2026 в Ethereum Sepolia, chain ID 11155111. Усі три вихідні коди підтверджено Sourcify v2 з **exact_match** для створення та runtime.
+
+| Контракт | Адреса / explorer | Верифікований код (Sourcify) |
+|---|---|---|
+| PaymentToken | [0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7](https://sepolia.etherscan.io/address/0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7) | [Exact match](https://repo.sourcify.dev/11155111/0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7) |
+| UserRegistry | [0xDC0b2f7047004Cf0C309e28901a5008a8be740a9](https://sepolia.etherscan.io/address/0xDC0b2f7047004Cf0C309e28901a5008a8be740a9) | [Exact match](https://repo.sourcify.dev/11155111/0xDC0b2f7047004Cf0C309e28901a5008a8be740a9) |
+| Escrow | [0xbF0B7C870417da84C54D154F7811C203EcC3CeB5](https://sepolia.etherscan.io/address/0xbF0B7C870417da84C54D154F7811C203EcC3CeB5) | [Exact match](https://repo.sourcify.dev/11155111/0xbF0B7C870417da84C54D154F7811C203EcC3CeB5) |
+
+Результати: results/deployment-sepolia.json, results/sepolia-verification.json. Etherscan використано для огляду транзакцій/адрес, Sourcify — для перевірки вихідного коду (не верифікація Etherscan). Frontend має конфігурацію обох мереж. Для запуску з наявними Sepolia-адресами після npm ci достатньо npm run frontend та вибору Sepolia в MetaMask. Щоб взаємодіяти з уже створеними угодами, потрібні відповідні ролі; для нового повного сценарію розгорніть власну копію.
+
+### Відтворення розгортання
+Створити окремі тестові акаунти, отримати тестові ETH для deployer та користувачів. Не використовувати реальні кошти або seed-фразу. Скопіювати .env.example до .env **локально**, вказати SEPOLIA_RPC_URL, DEPLOYER_PRIVATE_KEY (лише окремий тестовий гаманець), публічні CLIENT_ADDRESS, PROVIDER_ADDRESS, ARBITER_ADDRESS. .env і приватні ключі не комітити.
 ```bash
 npm run deploy:sepolia
+node scripts/verifySourcify.js
 npm run frontend
 ```
-Скрипт розгортає три контракти, призначає ролі, мінтить клієнту 1000 FTT та, якщо заданий ключ API, запускає верифікацію вихідного коду. У generated results/deployment-sepolia.json будуть фактичні адреси, статус перевірки й посилання explorer. Перемкнути MetaMask на Sepolia, chain ID 11155111, повторити кроки 1–6. Для демонстрації нерозгорнуті адреси не використовуються. Локальні адреси не є адресами Sepolia.
+Скрипт розгортає три контракти, призначає ролі, мінтить клієнту 1000 FTT. Опційний ETHERSCAN_API_KEY дає змогу верифікувати код також в Etherscan; verifySourcify.js працює без API-ключа, використовує точний JSON компілятора і потребує curl. Перемкнути MetaMask на Sepolia, chain ID 11155111, повторити кроки 1–6. Особи й адреси у демонстрації навчальні; локальні адреси не є адресами Sepolia.
+
+### Результат реальної угоди
+Два окремі тестові акаунти зареєстровано у Sepolia; угоду №1 на 100 FTT створено, виконано, прийнято і оплачено. Стан Released (4), баланс замовника 900 FTT, виконавця 100 FTT, lockedTotal і creditTotal 0. Повні підтверджені receipts та посилання на транзакції: results/sepolia-demo.json; вимірювання розгортання – results/sepolia-deployment-receipts.json. Перші перекази тестового ETH з фіксованим лімітом 21000 gas не виконалися; gas estimate поточної мережі для нових акаунтів був вищим. Повторено з eth_estimateGas + запасом 25%, після чого всі 9 транзакцій демонстрації підтверджено. Скрипт scripts/sepoliaDemo.js використовує локальний файл SEPOLIA_WALLETS_FILE з окремими тестовими ключами, не комітити його. Цей сценарій виконано через RPC; браузерний сценарій з EIP-1193 тестовим адаптером виконано локально.
 
 ## Slither
 Після npm ci й компіляції в окремому Python venv:

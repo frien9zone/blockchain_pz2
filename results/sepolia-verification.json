@@ -1,0 +1,36 @@
+{
+  "chainId": 11155111,
+  "verificationService": "Sourcify v2",
+  "contracts": {
+    "PaymentToken": {
+      "address": "0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-12-26T14:23:18Z",
+      "matchId": "63796981",
+      "verifiedSource": "https://repo.sourcify.dev/11155111/0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7",
+      "blockExplorer": "https://sepolia.etherscan.io/address/0x5ee2D7d4eb5D5455cF925a0d8bcc58F290Be57d7"
+    },
+    "UserRegistry": {
+      "address": "0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-12-26T14:23:38Z",
+      "matchId": "63797001",
+      "verifiedSource": "https://repo.sourcify.dev/11155111/0xDC0b2f7047004Cf0C309e28901a5008a8be740a9",
+      "blockExplorer": "https://sepolia.etherscan.io/address/0xDC0b2f7047004Cf0C309e28901a5008a8be740a9"
+    },
+    "Escrow": {
+      "address": "0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-12-26T14:23:58Z",
+      "matchId": "63797033",
+      "verifiedSource": "https://repo.sourcify.dev/11155111/0xbF0B7C870417da84C54D154F7811C203EcC3CeB5",
+      "blockExplorer": "https://sepolia.etherscan.io/address/0xbF0B7C870417da84C54D154F7811C203EcC3CeB5"
+    }
+  }
+}
