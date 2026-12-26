@@ -1,0 +1,37 @@
+[
+  {
+    "function": "createDeal",
+    "before": 207713,
+    "after": 183439,
+    "saved": 24274,
+    "percent": 11.69
+  },
+  {
+    "function": "deliver",
+    "before": 55464,
+    "after": 36499,
+    "saved": 18965,
+    "percent": 34.19
+  },
+  {
+    "function": "approve",
+    "before": 117771,
+    "after": 96919,
+    "saved": 20852,
+    "percent": 17.71
+  },
+  {
+    "function": "withdraw",
+    "before": 56897,
+    "after": 56897,
+    "saved": 0,
+    "percent": 0
+  },
+  {
+    "function": "resolveDispute",
+    "before": 120912,
+    "after": 102060,
+    "saved": 18852,
+    "percent": 15.59
+  }
+]

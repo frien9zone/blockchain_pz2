@@ -1,0 +1,2 @@
+PASS: EIP-1193 local browser bridge; 2 accounts; registration, funding, delivery, approval, withdrawal, readable error, indexed events.
+Customer: 900 FTT; provider: 100 FTT; pending payout: 0 FTT; screenshots: 7.

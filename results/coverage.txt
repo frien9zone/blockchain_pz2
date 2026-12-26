@@ -1,0 +1,109 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Version
+=======
+> solidity-coverage: v0.8.16
+
+Instrumenting for coverage...
+=============================
+
+> Escrow.sol
+> interfaces/IPaymentToken.sol
+> interfaces/IUserRegistry.sol
+> PaymentToken.sol
+> UserRegistry.sol
+
+Coverage skipped for:
+=====================
+
+> test/GasEscrowBaseline.sol
+> test/GasRegistryBaseline.sol
+> test/RoleBypassAttacker.sol
+> test/VulnerableEscrow.sol
+
+Compilation:
+============
+
+Compiled 35 Solidity files successfully (evm target: paris).
+
+Network Info
+============
+> HardhatEVM: v2.26.3
+> network:    hardhat
+
+
+
+  PaymentToken
+    ✔ ERC20 name/symbol, mint Transfer and balances (79ms)
+    ✔ rejects zero mint (53ms)
+    ✔ rejects unauthorized mint
+
+  Registry
+    ✔ registers roles, emits event, paginates (56ms)
+    ✔ rejects invalid kind and duplicate (41ms)
+    ✔ rejects invalid page arguments (43ms)
+    ✔ role revoked does not authorize creation (39ms)
+    ✔ admin grant alone is not a registered profile (42ms)
+    ✔ only recorder can update reputation (46ms)
+
+  Escrow creation and reads
+    ✔ rejects zero contract configuration (52ms)
+    ✔ emits funding event, records deal and liability (49ms)
+    ✔ requires client role (39ms)
+    ✔ rejects self and unregistered provider (39ms)
+    ✔ rejects zero amount and stale deadline (44ms)
+    ✔ insufficient allowance reverts atomically (44ms)
+    ✔ insufficient balance reverts atomically (47ms)
+    ✔ pagination full partial empty and validation (65ms)
+
+  Escrow normal flow and deadlines
+    ✔ client approves, provider pulls payment and reputation increases (63ms)
+    ✔ deliver only provider and only once (65ms)
+    ✔ delivery last second before deadline works (49ms)
+    ✔ delivery at deadline fails (46ms)
+    ✔ delivery one second after deadline fails (39ms)
+    ✔ approve checks client and state, no double settlement (51ms)
+    ✔ refund exactly at deadline, pay client separately (47ms)
+    ✔ refund checks party state and time (49ms)
+    ✔ provider claims at review boundary (47ms)
+    ✔ claim checks party, state and exact review boundary (48ms)
+    ✔ withdraw of multiple deals preserves total liabilities (63ms)
+
+  Disputes and emergency pause
+    ✔ client disputes funded, arbiter settles provider (49ms)
+    ✔ provider disputes delivered, arbiter refunds (48ms)
+    ✔ dispute checks party and state (43ms)
+    ✔ funded dispute at deadline fails (41ms)
+    ✔ resolve checks arbiter and dispute state (57ms)
+    ✔ pause restricts all mutations, but accrued withdrawal works (76ms)
+
+  EIP-712 meta-delivery
+    ✔ relayer pays gas, signer delivers, nonce and event updated (64ms)
+    ✔ rejects expired signature (57ms)
+    ✔ rejects wrong signer, malformed bytes and different deal (81ms)
+    ✔ valid signature cannot bypass delivery deadline (75ms)
+
+  Local educational access-control attack
+    vulnerable: attacker received 100 FTT
+    ✔ VULNERABLE: attacker steals deposited tokens by bypassing arbiter role (80ms)
+    fixed: attacker received 0 FTT; client refund 100 FTT
+    ✔ FIXED: identical attack fails, designated arbiter refunds client (79ms)
+
+
+  40 passing (2s)
+
+-----------------------|----------|----------|----------|----------|----------------|
+File                   |  % Stmts | % Branch |  % Funcs |  % Lines |Uncovered Lines |
+-----------------------|----------|----------|----------|----------|----------------|
+ contracts/            |      100 |    95.16 |      100 |      100 |                |
+  Escrow.sol           |      100 |    94.12 |      100 |      100 |                |
+  PaymentToken.sol     |      100 |      100 |      100 |      100 |                |
+  UserRegistry.sol     |      100 |      100 |      100 |      100 |                |
+ contracts/interfaces/ |      100 |      100 |      100 |      100 |                |
+  IPaymentToken.sol    |      100 |      100 |      100 |      100 |                |
+  IUserRegistry.sol    |      100 |      100 |      100 |      100 |                |
+-----------------------|----------|----------|----------|----------|----------------|
+All files              |      100 |    95.16 |      100 |      100 |                |
+-----------------------|----------|----------|----------|----------|----------------|
+
+> Istanbul reports written to ./coverage/ and ./coverage.json

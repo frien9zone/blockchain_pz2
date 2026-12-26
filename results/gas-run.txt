@@ -1,0 +1,65 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> freightescrow-pz2@1.0.0 gas
+> node scripts/runGas.js
+
+
+  PaymentToken
+    ✔ ERC20 name/symbol, mint Transfer and balances (314ms)
+    ✔ rejects zero mint (27ms)
+    ✔ rejects unauthorized mint (23ms)
+
+  Registry
+    ✔ registers roles, emits event, paginates (33ms)
+    ✔ rejects invalid kind and duplicate (31ms)
+    ✔ rejects invalid page arguments (21ms)
+    ✔ role revoked does not authorize creation (24ms)
+    ✔ admin grant alone is not a registered profile (31ms)
+    ✔ only recorder can update reputation (25ms)
+
+  Escrow creation and reads
+    ✔ rejects zero contract configuration (43ms)
+    ✔ emits funding event, records deal and liability (42ms)
+    ✔ requires client role (26ms)
+    ✔ rejects self and unregistered provider (24ms)
+    ✔ rejects zero amount and stale deadline (31ms)
+    ✔ insufficient allowance reverts atomically (21ms)
+    ✔ insufficient balance reverts atomically (21ms)
+    ✔ pagination full partial empty and validation (34ms)
+
+  Escrow normal flow and deadlines
+    ✔ client approves, provider pulls payment and reputation increases (37ms)
+    ✔ deliver only provider and only once (28ms)
+    ✔ delivery last second before deadline works (23ms)
+    ✔ delivery at deadline fails (23ms)
+    ✔ delivery one second after deadline fails (25ms)
+    ✔ approve checks client and state, no double settlement (25ms)
+    ✔ refund exactly at deadline, pay client separately (25ms)
+    ✔ refund checks party state and time (28ms)
+    ✔ provider claims at review boundary (21ms)
+    ✔ claim checks party, state and exact review boundary (21ms)
+    ✔ withdraw of multiple deals preserves total liabilities (26ms)
+
+  Disputes and emergency pause
+    ✔ client disputes funded, arbiter settles provider (23ms)
+    ✔ provider disputes delivered, arbiter refunds (23ms)
+    ✔ dispute checks party and state (22ms)
+    ✔ funded dispute at deadline fails (22ms)
+    ✔ resolve checks arbiter and dispute state (23ms)
+    ✔ pause restricts all mutations, but accrued withdrawal works (37ms)
+
+  EIP-712 meta-delivery
+    ✔ relayer pays gas, signer delivers, nonce and event updated (30ms)
+    ✔ rejects expired signature (23ms)
+    ✔ rejects wrong signer, malformed bytes and different deal (25ms)
+    ✔ valid signature cannot bypass delivery deadline (23ms)
+
+  Local educational access-control attack
+    vulnerable: attacker received 100 FTT
+    ✔ VULNERABLE: attacker steals deposited tokens by bypassing arbiter role (27ms)
+    fixed: attacker received 0 FTT; client refund 100 FTT
+    ✔ FIXED: identical attack fails, designated arbiter refunds client (28ms)
+
+
+  40 passing (1s)
+

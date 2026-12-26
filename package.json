@@ -1,0 +1,33 @@
+{
+  "name": "freightescrow-pz2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "gas": "node scripts/runGas.js",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "demo": "hardhat run scripts/demo.js",
+    "frontend": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "gas:compare": "hardhat run scripts/gasCompare.js",
+    "indexer": "node scripts/indexer.js"
+  },
+  "devDependencies": {
+    "hardhat": "2.26.3",
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "@nomicfoundation/hardhat-chai-matchers": "2.0.8",
+    "@nomicfoundation/hardhat-verify": "2.0.14",
+    "@openzeppelin/contracts": "5.2.0",
+    "ethers": "6.13.5",
+    "chai": "4.5.0",
+    "solidity-coverage": "0.8.16",
+    "hardhat-gas-reporter": "1.0.10",
+    "dotenv": "16.4.7",
+    "solc": "0.8.28",
+    "vite": "6.1.0"
+  }
+}

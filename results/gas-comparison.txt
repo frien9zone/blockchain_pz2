@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> freightescrow-pz2@1.0.0 gas:compare
+> hardhat run scripts/gasCompare.js
+
+┌─────────┬──────────────────┬────────┬────────┬───────┬─────────┐
+│ (index) │ function         │ before │ after  │ saved │ percent │
+├─────────┼──────────────────┼────────┼────────┼───────┼─────────┤
+│ 0       │ 'createDeal'     │ 207713 │ 183439 │ 24274 │ 11.69   │
+│ 1       │ 'deliver'        │ 55464  │ 36499  │ 18965 │ 34.19   │
+│ 2       │ 'approve'        │ 117771 │ 96919  │ 20852 │ 17.71   │
+│ 3       │ 'withdraw'       │ 56897  │ 56897  │ 0     │ 0       │
+│ 4       │ 'resolveDispute' │ 120912 │ 102060 │ 18852 │ 15.59   │
+└─────────┴──────────────────┴────────┴────────┴───────┴─────────┘

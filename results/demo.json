@@ -1,0 +1,37 @@
+{
+  "contract": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+  "customer": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "provider": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+  "relayer": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+  "steps": [
+    {
+      "label": "Customer funds deal",
+      "tx": "0x830477b70cfba8e3e277676c2128e6df7f28d219e44f40a164eda12930889bf1",
+      "gas": 183439,
+      "status": 1
+    },
+    {
+      "label": "Relayer submits provider EIP-712 signature",
+      "tx": "0x8f39434798971457168cde9f12abef5ee9f0f14cd1a36e241245b78b17ca0638",
+      "gas": 68139,
+      "status": 1
+    },
+    {
+      "label": "Customer approves",
+      "tx": "0x731ef67473408424fcee2973e32de8b21c1a1c03ae33bc6de773dc00b30ca8c4",
+      "gas": 96919,
+      "status": 1
+    },
+    {
+      "label": "Provider withdraws",
+      "tx": "0xe3067ef3e1dde8fd11a54d1edbb88d0b13bf69e5a25af23eeafb162d3b1e7bc0",
+      "gas": 56897,
+      "status": 1
+    }
+  ],
+  "providerBalance": "100.0",
+  "contractBalance": "0.0",
+  "locked": "0.0",
+  "credit": "0.0",
+  "reputation": 1
+}

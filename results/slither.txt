@@ -1,0 +1,27 @@
+Problem executing hardhat: npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+
+Escrow.deliverBySig(uint256,uint256,bytes) (contracts/Escrow.sol#93-103) ignores return value by (recovered,err,None) = ECDSA.tryRecover(digest,signature) (contracts/Escrow.sol#98)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unused-return
+
+Escrow.createDeal(address,uint128,uint64) (contracts/Escrow.sol#68-79) uses timestamp for comparisons
+	Dangerous comparisons:
+	- deadline <= block.timestamp (contracts/Escrow.sol#72)
+Escrow.deliverBySig(uint256,uint256,bytes) (contracts/Escrow.sol#93-103) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > validUntil (contracts/Escrow.sol#95)
+Escrow.claimAfterReview(uint256) (contracts/Escrow.sol#112-118) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < uint256(d.deliveredAt) + REVIEW_PERIOD (contracts/Escrow.sol#116)
+Escrow.refundExpired(uint256) (contracts/Escrow.sol#120-126) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < d.deadline (contracts/Escrow.sol#124)
+Escrow.openDispute(uint256) (contracts/Escrow.sol#128-135) uses timestamp for comparisons
+	Dangerous comparisons:
+	- d.state == State.Funded && block.timestamp >= d.deadline (contracts/Escrow.sol#132)
+Escrow._deliver(uint256,address) (contracts/Escrow.sol#159-167) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp >= d.deadline (contracts/Escrow.sol#163)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+. analyzed (37 contracts with 100 detectors), 7 result(s) found
+SLITHER EXIT 255

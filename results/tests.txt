@@ -1,0 +1,63 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Compiled 2 Solidity files successfully (evm target: paris).
+
+
+  PaymentToken
+    ✔ ERC20 name/symbol, mint Transfer and balances (346ms)
+    ✔ rejects zero mint
+    ✔ rejects unauthorized mint
+
+  Registry
+    ✔ registers roles, emits event, paginates (41ms)
+    ✔ rejects invalid kind and duplicate
+    ✔ rejects invalid page arguments
+    ✔ role revoked does not authorize creation
+    ✔ admin grant alone is not a registered profile
+    ✔ only recorder can update reputation
+
+  Escrow creation and reads
+    ✔ rejects zero contract configuration (43ms)
+    ✔ emits funding event, records deal and liability
+    ✔ requires client role
+    ✔ rejects self and unregistered provider
+    ✔ rejects zero amount and stale deadline
+    ✔ insufficient allowance reverts atomically
+    ✔ insufficient balance reverts atomically
+    ✔ pagination full partial empty and validation
+
+  Escrow normal flow and deadlines
+    ✔ client approves, provider pulls payment and reputation increases
+    ✔ deliver only provider and only once
+    ✔ delivery last second before deadline works
+    ✔ delivery at deadline fails
+    ✔ delivery one second after deadline fails
+    ✔ approve checks client and state, no double settlement
+    ✔ refund exactly at deadline, pay client separately
+    ✔ refund checks party state and time
+    ✔ provider claims at review boundary
+    ✔ claim checks party, state and exact review boundary
+    ✔ withdraw of multiple deals preserves total liabilities
+
+  Disputes and emergency pause
+    ✔ client disputes funded, arbiter settles provider
+    ✔ provider disputes delivered, arbiter refunds
+    ✔ dispute checks party and state
+    ✔ funded dispute at deadline fails
+    ✔ resolve checks arbiter and dispute state
+    ✔ pause restricts all mutations, but accrued withdrawal works (38ms)
+
+  EIP-712 meta-delivery
+    ✔ relayer pays gas, signer delivers, nonce and event updated
+    ✔ rejects expired signature
+    ✔ rejects wrong signer, malformed bytes and different deal
+    ✔ valid signature cannot bypass delivery deadline
+
+  Local educational access-control attack
+    vulnerable: attacker received 100 FTT
+    ✔ VULNERABLE: attacker steals deposited tokens by bypassing arbiter role
+    fixed: attacker received 0 FTT; client refund 100 FTT
+    ✔ FIXED: identical attack fails, designated arbiter refunds client
+
+
+  40 passing (1s)
+
