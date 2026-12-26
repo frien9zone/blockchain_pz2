@@ -60,7 +60,7 @@ python -m pip install slither-analyzer==0.11.3
 npx hardhat compile --force
 slither . --compile-force-framework hardhat --hardhat-ignore-compile --filter-paths 'contracts/test|node_modules' --json results/slither.json
 ```
-Знайдено сім зауважень (низький рівень); Slither може повернути ненульовий код через детектори. Відповіді на всі зауваження наведені в results/SECURITY.md. Це не незалежний аудит для використання реальних коштів.
+Знайдено сім зауважень (одне Medium, шість Low); Slither може повернути ненульовий код через детектори. Відповіді на всі зауваження наведені в results/SECURITY.md. Це не незалежний аудит для використання реальних коштів.
 
 ## Автоматична браузерна перевірка
 Після локальних запусків встановити Python Playwright і Chromium (`pip install playwright; playwright install chromium`), запустити `python scripts/ui_smoke.py`. Перевірка використовує **тестовий EIP-1193 адаптер до локального Hardhat RPC**, а не встановлене розширення MetaMask. Реальні транзакції в локальному EVM, два акаунти, без ключів у коді. Для тесту потрібна чиста локальна мережа з щойно розгорнутими контрактами. Скріншоти пишуться у results/ui.
